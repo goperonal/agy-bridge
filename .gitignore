@@ -1,0 +1,28 @@
+# Environment & Secrets (NEVER commit real env files)
+.env
+.env.*
+!.env.example
+credentials/
+
+# Runtime data, SQLite databases, logs, and downloaded attachments
+data/
+data-*/
+inbox/
+inbox-*/
+*.sqlite
+*.sqlite-*
+*.log
+state.json
+
+# Server-specific PM2 config & personal/local scripts
+ecosystem.config.cjs
+scripts/*
+!scripts/setup-accounts.sh
+bot.py
+
+# Build & Dependencies
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.DS_Store

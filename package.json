@@ -1,0 +1,26 @@
+{
+  "name": "agy-chat-bridge",
+  "version": "2.0.0",
+  "description": "Optimized Telegram & Discord bridge for Antigravity CLI (agy) using official stream-json mode",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "node --import tsx --test test/render.test.ts test/session-media.test.ts test/accounts.test.ts test/discord.test.ts",
+    "test:integration": "node --import tsx --test test/agy-integration.test.ts",
+    "test:all": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0",
+    "marked": "^15.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
